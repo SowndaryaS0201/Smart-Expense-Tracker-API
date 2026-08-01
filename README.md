@@ -29,6 +29,11 @@ uvicorn expense_tracker.main:app --reload --host 0.0.0.0 --port 8000
 docker build -t expense-tracker .
 docker run -p 8000:8000 expense-tracker
 ```
+## Application
+<img width="1031" height="631" alt="image" src="https://github.com/user-attachments/assets/a7a077d3-e398-4ef7-b9aa-01e44f4fa628" />
+
+<img width="1031" height="631"  alt="image" src="https://github.com/user-attachments/assets/fc566376-b3a5-4513-8d2d-66602f0575e5" />
+
 
 ## Run tests
 ```bash
