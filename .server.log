@@ -1,0 +1,109 @@
+INFO:     127.0.0.1:54509 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54509 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51784 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51784 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52211 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52211 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49813 - "GET /api/expenses?category=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63171 - "POST /api/expenses HTTP/1.1" 201 Created
+INFO:     127.0.0.1:63171 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64416 - "GET /api/expenses?category=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53402 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53402 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53402 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57731 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64722 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64722 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60271 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51505 - "POST /api/expenses HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51505 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51505 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58030 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65203 - "GET /api/expenses?category=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65012 - "GET /api/expenses/summary?category=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57112 - "DELETE /api/expenses/1 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57112 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57112 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64018 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64018 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64018 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50739 - "GET /api/expenses?category=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53916 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53916 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53916 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64948 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56124 - "POST /api/expenses HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56124 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55892 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56124 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63195 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63195 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59759 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63195 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62828 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62828 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62828 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57861 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52777 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60765 - "POST /api/expenses HTTP/1.1" 201 Created
+INFO:     127.0.0.1:60765 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60765 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61307 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63059 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49722 - "POST /api/expenses HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49722 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49722 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59236 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62539 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53500 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53500 - "GET /api/expenses?search=f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56321 - "GET /api/expenses/summary?search=f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60540 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60540 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56321 - "GET /api/expenses/summary?search=fo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60540 - "GET /api/expenses?search=fo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53500 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53500 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53500 - "GET /api/expenses?search=foo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56321 - "GET /api/expenses/summary?search=foo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60540 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60540 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56321 - "GET /api/expenses/summary?search=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60540 - "GET /api/expenses?search=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53500 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49725 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49725 - "GET /api/expenses?category=food&search=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52423 - "GET /api/expenses/summary?category=food&search=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50106 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49693 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61027 - "GET /api/expenses/summary?category=stationary&search=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49693 - "GET /api/expenses?category=stationary&search=food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50447 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50447 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49693 - "GET /api/expenses/summary?category=stationary&search=foo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50447 - "GET /api/expenses?category=stationary&search=foo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61027 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61027 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61027 - "GET /api/expenses?category=stationary&search=fo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50447 - "GET /api/expenses/summary?category=stationary&search=fo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49693 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50447 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49693 - "GET /api/expenses/summary?category=stationary&search=f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50447 - "GET /api/expenses?category=stationary&search=f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61027 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61027 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61027 - "GET /api/expenses?category=stationary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50447 - "GET /api/expenses/summary?category=stationary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49693 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51189 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56817 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56817 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56817 - "GET /api/expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57112 - "GET /api/expenses/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55622 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65043 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65049 - "GET /api/expenses/monthly-summary HTTP/1.1" 404 Not Found
